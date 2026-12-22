@@ -25,7 +25,7 @@
 	},
 	"dependencies": {
 		"@babel/parser": "7.24.1",
-		"semver": "7.5.3",
+		"semver": "7.8.6",
 		"prettier": "catalog:",
 		"remotion": "workspace:*",
 		"recast": "0.23.11",
