@@ -27,7 +27,7 @@
 		"remotion": "workspace:*",
 		"@remotion/streaming": "workspace:*",
 		"source-map": "^0.8.0-beta.0",
-		"ws": "8.17.1",
+		"ws": "8.23.0",
 		"@remotion/licensing": "workspace:*"
 	},
 	"peerDependencies": {
